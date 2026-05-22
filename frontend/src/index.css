@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-800 font-sans antialiased;
+    /* Force mobile view constraints for desktop */
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #F7F8FA;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+  }
+}
+
+/* Custom Scrollbar hide */
+::-webkit-scrollbar {
+  display: none;
+}
