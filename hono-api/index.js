@@ -62,7 +62,7 @@ app.post('/api/auth/login', async (c) => {
 });
 
 // Protect all routes below this line
-app.use('/api/v1/*', jwt({ secret: JWT_SECRET }));
+app.use('/api/v1/*', jwt({ secret: JWT_SECRET, alg: 'HS256' }));
 
 // 2. User Endpoints
 app.get('/api/v1/user/profile', async (c) => {

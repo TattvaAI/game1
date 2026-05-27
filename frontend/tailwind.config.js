@@ -7,11 +7,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#FB5755',
-        'primary-dark': '#E91228',
-        background: '#F7F8FA',
-        surface: '#FFFFFF',
+        primary: 'var(--primary)',
+        'primary-dark': 'var(--primary-dark)',
+        background: 'var(--background)',
+        surface: 'var(--surface)',
+        accent: 'var(--accent)',
+        'accent-gold': 'var(--accent-gold)',
+        muted: 'var(--muted)',
+        border: 'var(--border)',
+        foreground: 'var(--foreground)'
       },
+      backgroundImage: {
+        'gradient-primary': 'linear-gradient(90deg, #FA7C7C 0%, #f96868 100%)',
+        'gradient-gold': 'linear-gradient(90deg, #FFD700 0%, #FFA500 100%)'
+      }
     },
   },
   plugins: [],

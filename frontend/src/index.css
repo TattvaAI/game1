@@ -3,14 +3,27 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: #F2F2F2; /* Standard 66 light gray bg */
+    --surface: #FFFFFF;    /* Pure white cards */
+    --primary: #f96868;    /* The classic 66 red */
+    --primary-dark: #E55555;
+    --accent: #2E86DE;     /* Standard blue accent */
+    --accent-gold: #FFB100;
+    --muted: #8E8E93;
+    --border: #E5E5EA;
+    --foreground: #333333; /* Dark text for readability */
+  }
+
   body {
-    @apply bg-background text-gray-800 font-sans antialiased;
+    @apply bg-background text-foreground font-sans antialiased;
     /* Force mobile view constraints for desktop */
     max-width: 480px;
     margin: 0 auto;
     min-height: 100vh;
-    background-color: #F7F8FA;
-    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    box-shadow: 0 0 20px rgba(0,0,0,0.1); /* Subtle shadow */
+    position: relative;
+    overflow-x: hidden;
   }
 }
 
